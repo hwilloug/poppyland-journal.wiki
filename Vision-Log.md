@@ -4,3 +4,4 @@
 - Chapters are selected start and end dates
 - Can filter journal entries based on chapter
 - Default chapter is current date's chapter
+- Maybe call them Eras?
